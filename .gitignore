@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data
+storage/incoming/*
+storage/processing/*
+storage/results/*
+storage/samples/*
+!storage/*/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Docker/local DB
+postgres-data/
+orthanc-storage/
+redis-data/
